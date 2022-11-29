@@ -20,7 +20,7 @@ https://github.com/nbw/qrusty/actions
 3. Generate checksum 
 
 ```
-mix rustler_precompiled.download Qrusty --all --print
+mix rustler_precompiled.download Qrusty.Native --all --print
 ```
 
 The generated file doesn't need to be tracked/committed.
